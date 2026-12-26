@@ -17,6 +17,11 @@
   - `ajaxapp` … GitHub ユーザー情報を取得するブラウザ用サンプル（外部 API を利用）
 - CI（`.github/workflows/main.yml`）は `nodecli`・`todoapp`・`ajaxapp` で `npm install` → `npm test` を実行します。
 
+## ブランチ運用
+
+- ブランチは `main` から切り、PR も `main` に向けます。`develop` ブランチは使いません。
+- `main` へマージすると、Release Drafter（`.github/workflows/release-drafter.yml`）がリリースを公開します。
+
 ## ツールチェーン（`.tool-versions` で固定）
 
 - Node.js（`nodejs` 行、nvm で導入）と bun（`bun` 行）のバージョンは `.tool-versions` を正とします。
